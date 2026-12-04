@@ -1,52 +1,59 @@
-# Ghost Hunter Pro 
-## Don't be scared of ghosts, hunt them.
+# Ghost Hunter Pro
+## Hayaletlerden korkma, onları avla.
 
-<img width="1264" height="861" alt="GhostHunterPro_xn75flKJMu" src="https://github.com/user-attachments/assets/8140cee8-95a4-4a52-89e6-5514c8d753d9" />
+![Ghost Hunter Pro](docs/screenshot.png)
 
-## Description
+## Açıklama
 
-**Ghost Hunter Pro** is a desktop tool that helps you find and clean leftover game files.
+**Ghost Hunter Pro**, bilgisayarında kalan oyun artıklarını (kayıt dosyaları, ayar dosyaları, crack kalıntıları vb.) bulup temizlemene yardım eden bir masaüstü uygulamasıdır.
 
-It is designed to make common leftover folders easier to inspect, organize, archive, and remove.
+Bu sürüm, [MarchTheDev/GhostHunterPro](https://github.com/MarchTheDev/GhostHunterPro) projesinin bir kopyasıdır ve şu değişiklikleri içerir:
+- **Sade, siyah-beyaz arayüz:** Varsayılan tema "Mono", yazı tipi klasik Georgia.
+- **C++ sürümü (`native/`):** Uygulamanın aynı arayüzü ve aynı verileri kullanan C++ (WebView2) sürümü. Python gerektirmez, tek bir `.exe` dosyasıdır (~6 MB) ve kütüphane taraması yaklaşık 2 kat daha hızlıdır.
 
-## Main features
-- Search a game by **name** or **Steam AppID**
-- View known leftover paths for a specific game
-- Browse a **Library** of detected leftovers found on the PC
-- Hide games you do not want to see in the active library
-- Open leftover folders directly in Explorer
-- Delete selected leftovers or all leftovers for a game
-- Keep a small **Recent Hunts** history
+## Özellikler
+- Oyunu **adıyla** veya **Steam AppID** ile ara
+- Bir oyuna ait bilinen artık klasörleri gör
+- Bilgisayarda bulunan artıkları görsel bir **Kütüphane** içinde incele
+- Görmek istemediğin oyunları kütüphaneden gizle
+- Artık klasörlerini doğrudan Dosya Gezgini'nde aç
+- Seçili artıkları veya bir oyunun tüm artıklarını sil
+- Silmeden önce yedek al
+- Son aramaların kısa bir **geçmişini** tut
 
-## Sections
-### Home
-Use the search bar to hunt leftovers for a specific game.
+## Bölümler
+### Ana Sayfa
+Arama çubuğuyla belirli bir oyunun artıklarını ara.
 
-### Library
-Browse detected leftover games in a visual grid and manage them more easily.
+### Kütüphane
+Bulunan oyunları görsel bir ızgarada gör ve kolayca yönet.
 
-### Settings
-Check version/build information, manage update-related actions and customize your experience in the tool with custom themes and various fonts.
+### Ayarlar
+Sürüm bilgisini gör, güncellemeleri kontrol et; tema ve yazı tipiyle uygulamayı kişiselleştir.
 
+## İndirme
+En kolay yol **[Releases](../../releases)** sayfasıdır. Oradaki `GhostHunterPro.exe` dosyasını indirip çalıştırman yeterli.
 
-## Downloads
-The easiest way to get the software is from the **GitHub Releases** page.
+Gereksinim: Microsoft Edge WebView2 Runtime (Windows 10/11'de genelde zaten yüklüdür).
 
-There you can download:
-- the **installer** version
-- the **portable** version
+## C++ sürümünü derleme
+Visual Studio Build Tools (C++) ve [WebView2 SDK](https://www.nuget.org/packages/Microsoft.Web.WebView2) gerekir:
 
-## Notes
-- **The software might get flagged as a virus, it's a false positive. This is caused from the fact that it looks inside folders such appdata and has the function of deleting files.**
-- Always review paths before deleting anything.
-- Some actions may work better when run with Administrator permissions.
-- The app may detect both local leftovers and store platforms traces depending on where files are stored.
+```powershell
+powershell -ExecutionPolicy Bypass -File native\build.ps1 -WebView2Sdk <WebView2 SDK klasörü>
+```
 
-## License
-This project is licensed under the GNU GPL v3 License. See the [LICENSE](LICENSE.txt) file for details.
+Çıktı: `native\build\GhostHunterPro.exe`
 
-## Authors and Acknowledgments
+## Notlar
+- **Antivirüs programı uygulamayı virüs olarak işaretleyebilir; bu yanlış alarmdır.** Uygulama AppData gibi klasörlerin içine baktığı ve dosya silebildiği için böyle olabilir.
+- Bir şey silmeden önce yolları mutlaka kontrol et.
+- Bazı işlemler Yönetici olarak çalıştırıldığında daha iyi çalışabilir.
+- Uygulama, dosyaların nerede durduğuna göre hem yerel artıkları hem de mağaza platformlarının (Steam, Epic, GOG) izlerini bulabilir.
 
-- [TheMarch88](https://github.com/MarchTheDev) - Core Developer
+## Lisans
+Bu proje GNU GPL v3 lisansı ile lisanslanmıştır. Ayrıntılar için [LICENSE](LICENSE.txt) dosyasına bak.
 
-# NEWS
+## Yazarlar
+- [TheMarch88](https://github.com/MarchTheDev) - Asıl geliştirici
+- [Coyloe](https://github.com/Coyloe) - Siyah-beyaz arayüz ve C++ sürümü
