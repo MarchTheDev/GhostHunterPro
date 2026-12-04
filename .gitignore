@@ -6,3 +6,5 @@
 /.ghosthunter_data/*
 /.ghosthunter_data/
 /README.md
+
+native/build/

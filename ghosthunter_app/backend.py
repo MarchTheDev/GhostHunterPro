@@ -19,6 +19,7 @@ from .utils import normalize_name
 
 class Backend:
     THEME_OPTIONS = [
+        {"id": "mono", "label": "Mono", "description": "Minimal black and white with classic serif type."},
         {"id": "neon", "label": "Neon", "description": "Classic cyan and purple look."},
         {"id": "rubellite", "label": "Rubellite", "description": "Deep rubellite red."},
         {"id": "midnight", "label": "Midnight", "description": "Cool blue and steel accents."},
@@ -202,7 +203,7 @@ class Backend:
 
     def set_theme(self, theme_name: str) -> dict[str, Any]:
         allowed = {option["id"] for option in self.THEME_OPTIONS}
-        self.state.set_theme(theme_name if theme_name in allowed else "neon")
+        self.state.set_theme(theme_name if theme_name in allowed else "mono")
         self._save()
         return {"ok": True, "theme": self.state.theme()}
 
