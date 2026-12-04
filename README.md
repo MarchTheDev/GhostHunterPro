@@ -1,4 +1,4 @@
-# Ghost Hunter Pro
+﻿# Ghost Hunter Pro
 ## Hayaletlerden korkma, onları avla.
 
 ![Ghost Hunter Pro](docs/screenshot.png)
@@ -9,7 +9,7 @@
 
 Bu sürüm, [MarchTheDev/GhostHunterPro](https://github.com/MarchTheDev/GhostHunterPro) projesinin bir kopyasıdır ve şu değişiklikleri içerir:
 - **Sade, siyah-beyaz arayüz:** Varsayılan tema "Mono", yazı tipi klasik Georgia.
-- **C++ sürümü (`native/`):** Uygulamanın aynı arayüzü ve aynı verileri kullanan C++ (WebView2) sürümü. Python gerektirmez, tek bir `.exe` dosyasıdır (~6 MB) ve kütüphane taraması yaklaşık 2 kat daha hızlıdır.
+- **C++ ile yeniden yazıldı:** Python sürümü kaldırıldı. Uygulama artık C++ (WebView2) ile çalışıyor; tek bir `.exe` dosyasıdır (~6 MB) ve kütüphane taraması yaklaşık 2 kat daha hızlıdır.
 
 ## Özellikler
 - Oyunu **adıyla** veya **Steam AppID** ile ara
@@ -36,14 +36,14 @@ En kolay yol **[Releases](../../releases)** sayfasıdır. Oradaki `GhostHunterPr
 
 Gereksinim: Microsoft Edge WebView2 Runtime (Windows 10/11'de genelde zaten yüklüdür).
 
-## C++ sürümünü derleme
+## Derleme
 Visual Studio Build Tools (C++) ve [WebView2 SDK](https://www.nuget.org/packages/Microsoft.Web.WebView2) gerekir:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File native\build.ps1 -WebView2Sdk <WebView2 SDK klasörü>
+powershell -ExecutionPolicy Bypass -File build.ps1 -WebView2Sdk <WebView2 SDK klasörü>
 ```
 
-Çıktı: `native\build\GhostHunterPro.exe`
+Çıktı: `build\GhostHunterPro.exe`
 
 ## Notlar
 - **Antivirüs programı uygulamayı virüs olarak işaretleyebilir; bu yanlış alarmdır.** Uygulama AppData gibi klasörlerin içine baktığı ve dosya silebildiği için böyle olabilir.

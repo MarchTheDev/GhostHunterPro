@@ -1,10 +1,10 @@
-/build_exe.bat
+﻿/build_exe.bat
 /.vs/
 /build_release.bat
 /__pycache__/
 /ghosthunter_app/__pycache__/
 /.ghosthunter_data/*
 /.ghosthunter_data/
-/README.md
 
-native/build/
+/build/
+/dist/
