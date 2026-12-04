@@ -1,0 +1,1355 @@
+{
+ "known_games": {
+  "balatro": {
+   "name": "Balatro",
+   "appid": "2379780",
+   "aliases": [
+    "Balatro"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\Balatro"
+   ]
+  },
+  "hitman3": {
+   "name": "HITMAN World of Assassination",
+   "appid": "1659040",
+   "aliases": [
+    "HITMAN3",
+    "HITMAN 3",
+    "HITMAN III",
+    "Hitman 3"
+   ],
+   "patterns": [
+    "{APPDATA}\\IO Interactive\\Epic\\*\\HITMAN3",
+    "{LOCAL}\\IO Interactive\\Epic\\*\\HITMAN3",
+    "{APPDATA}\\IO Interactive\\HITMAN3"
+   ]
+  },
+  "hitmanworldofassassination": {
+   "name": "HITMAN World of Assassination",
+   "appid": "1659040",
+   "aliases": [
+    "HITMAN3",
+    "HITMAN 3",
+    "HITMAN III",
+    "Hitman 3"
+   ],
+   "patterns": [
+    "{APPDATA}\\IO Interactive\\Epic\\*\\HITMAN3",
+    "{LOCAL}\\IO Interactive\\Epic\\*\\HITMAN3",
+    "{APPDATA}\\IO Interactive\\HITMAN3"
+   ]
+  },
+  "hitmaniii": {
+   "name": "HITMAN World of Assassination",
+   "appid": "1659040",
+   "aliases": [
+    "HITMAN3",
+    "HITMAN 3",
+    "HITMAN III",
+    "Hitman 3"
+   ],
+   "patterns": [
+    "{APPDATA}\\IO Interactive\\Epic\\*\\HITMAN3",
+    "{LOCAL}\\IO Interactive\\Epic\\*\\HITMAN3",
+    "{APPDATA}\\IO Interactive\\HITMAN3"
+   ]
+  },
+  "assettocorsaevo": {
+   "name": "Assetto Corsa EVO",
+   "appid": "3058630",
+   "aliases": [
+    "ACE",
+    "Assetto Corsa EVO",
+    "AssettoCorsaEVO"
+   ],
+   "patterns": [
+    "{LOCAL}\\ACE\\Saved",
+    "{LOCAL}\\ACE\\Saved\\SaveGames",
+    "{LOCAL}\\ACE\\Saved\\Config"
+   ]
+  },
+  "ace": {
+   "name": "Assetto Corsa EVO",
+   "appid": "3058630",
+   "aliases": [
+    "ACE",
+    "Assetto Corsa EVO",
+    "AssettoCorsaEVO"
+   ],
+   "patterns": [
+    "{LOCAL}\\ACE\\Saved",
+    "{LOCAL}\\ACE\\Saved\\SaveGames",
+    "{LOCAL}\\ACE\\Saved\\Config"
+   ]
+  },
+  "legobatmanlegacyofthedarkknight": {
+   "name": "LEGO Batman: Legacy of the Dark Knight",
+   "appid": "2215200",
+   "aliases": [
+    "LEGO Batman Legacy of the Dark Knight",
+    "LEGO Batman - Legacy of the Dark Knight",
+    "LEGO® Batman™: Legacy of the Dark Knight",
+    "Dinner"
+   ],
+   "patterns_only": true,
+   "patterns": [
+    "{LOCAL}\\Warner Bros. Interactive Entertainment\\LEGO Batman - Legacy of the Dark Knight\\SaveGames",
+    "{LOCAL}\\Dinner\\Saved\\Config\\Windows"
+   ]
+  },
+  "legobatmanlegacyofthedarkknightdinner": {
+   "name": "LEGO Batman: Legacy of the Dark Knight",
+   "appid": "2215200",
+   "aliases": [
+    "Dinner",
+    "LEGO Batman - Legacy of the Dark Knight"
+   ],
+   "patterns_only": true,
+   "patterns": [
+    "{LOCAL}\\Warner Bros. Interactive Entertainment\\LEGO Batman - Legacy of the Dark Knight\\SaveGames",
+    "{LOCAL}\\Dinner\\Saved\\Config\\Windows"
+   ]
+  },
+  "dispatch": {
+   "name": "Dispatch",
+   "aliases": [
+    "Dispatch"
+   ],
+   "patterns": [
+    "{APPDATA}\\Dispatch",
+    "{LOCAL}\\Dispatch",
+    "{LOCAL}\\Dispatch\\Saved",
+    "{LOCAL}\\Dispatch\\Saved\\SaveGames",
+    "{SAVEDGAMES}\\Dispatch",
+    "{DOCS}\\My Games\\Dispatch"
+   ]
+  },
+  "assettocorsa": {
+   "name": "Assetto Corsa",
+   "appid": "244210",
+   "aliases": [
+    "Assetto Corsa"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{DOCS}\\Assetto Corsa",
+    "{DOCS}\\Assetto Corsa\\cfg",
+    "{DOCS}\\Assetto Corsa\\setups",
+    "{DOCS}\\Assetto Corsa\\replay"
+   ]
+  },
+  "assettocorsacompetizione": {
+   "name": "Assetto Corsa Competizione",
+   "appid": "805550",
+   "aliases": [
+    "Assetto Corsa Competizione",
+    "ACC"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{DOCS}\\Assetto Corsa Competizione",
+    "{DOCS}\\Assetto Corsa Competizione\\Config",
+    "{DOCS}\\Assetto Corsa Competizione\\Savegames",
+    "{DOCS}\\Assetto Corsa Competizione\\Customs"
+   ]
+  },
+  "thelastofusparti": {
+   "name": "The Last of Us Part I",
+   "appid": "1888930",
+   "aliases": [
+    "The Last of Us Part 1",
+    "TLOU1",
+    "TLOU Part I"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{SAVEDGAMES}\\The Last of Us Part I",
+    "{SAVEDGAMES}\\The Last of Us Part I\\users\\*\\savedata",
+    "{DOCS}\\The Last of Us Part I"
+   ]
+  },
+  "thelastofuspartiiremastered": {
+   "name": "The Last of Us Part II Remastered",
+   "appid": "2531310",
+   "aliases": [
+    "The Last of Us Part 2",
+    "TLOU2",
+    "TLOU Part II"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{DOCS}\\The Last of Us Part II",
+    "{DOCS}\\The Last of Us Part II\\*\\savedata",
+    "{SAVEDGAMES}\\The Last of Us Part II",
+    "{SAVEDGAMES}\\The Last of Us Part II\\*\\savedata"
+   ]
+  },
+  "kingdomcome2": {
+   "name": "Kingdom Come: Deliverance II",
+   "appid": "1771300",
+   "aliases": [
+    "Kingdom Come Deliverance 2",
+    "KCD2"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{SAVEDGAMES}\\kingdomcome2",
+    "{SAVEDGAMES}\\kingdomcome2\\saves",
+    "{SAVEDGAMES}\\kingdomcome2\\profiles\\default"
+   ]
+  },
+  "cairn": {
+   "name": "Cairn",
+   "appid": "1588550",
+   "aliases": [
+    "Cairn_RETAIL",
+    "Cairn RETAIL"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{SAVEDGAMES}\\TheGameBakers\\Cairn_RETAIL",
+    "{SAVEDGAMES}\\TheGameBakers\\Cairn_RETAIL\\SAVEGAMES\\RETAIL\\STORY",
+    "{SAVEDGAMES}\\TheGameBakers\\Cairn_RETAIL\\PERSISTENT\\PLAYER",
+    "{SAVEDGAMES}\\TheGameBakers\\Cairn"
+   ]
+  },
+  "eldenring": {
+   "name": "Elden Ring",
+   "appid": "1245620",
+   "aliases": [
+    "Elden Ring",
+    "ELDEN RING"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\EldenRing"
+   ]
+  },
+  "sekiro": {
+   "name": "Sekiro: Shadows Die Twice",
+   "appid": "814380",
+   "aliases": [
+    "Sekiro",
+    "Sekiro Shadows Die Twice"
+   ],
+   "patterns": [
+    "{APPDATA}\\Sekiro"
+   ]
+  },
+  "darksoulsiii": {
+   "name": "DARK SOULS III",
+   "appid": "374320",
+   "aliases": [
+    "Dark Souls 3",
+    "Dark Souls III",
+    "DS3"
+   ],
+   "patterns": [
+    "{APPDATA}\\DarkSoulsIII"
+   ]
+  },
+  "darksoulsii": {
+   "name": "DARK SOULS II",
+   "appid": "236430",
+   "aliases": [
+    "Dark Souls 2",
+    "Dark Souls II",
+    "DS2"
+   ],
+   "patterns": [
+    "{APPDATA}\\DarkSoulsII"
+   ]
+  },
+  "armoredcore6": {
+   "name": "ARMORED CORE VI",
+   "appid": "1888160",
+   "aliases": [
+    "Armored Core 6",
+    "Armored Core VI",
+    "AC6",
+    "ACVI"
+   ],
+   "patterns": [
+    "{APPDATA}\\ArmoredCore6"
+   ]
+  },
+  "hades": {
+   "name": "Hades",
+   "appid": "1145360",
+   "aliases": [
+    "Hades"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\Hades"
+   ]
+  },
+  "hadesii": {
+   "name": "Hades II",
+   "appid": "1145350",
+   "aliases": [
+    "Hades 2",
+    "Hades II"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\HadesII"
+   ]
+  },
+  "bastion": {
+   "name": "Bastion",
+   "appid": "107100",
+   "aliases": [
+    "Bastion"
+   ],
+   "patterns": [
+    "{LOCAL}\\Bastion"
+   ]
+  },
+  "cyberpunk2077": {
+   "name": "Cyberpunk 2077",
+   "appid": "1091500",
+   "aliases": [
+    "Cyberpunk 2077",
+    "Cyberpunk",
+    "CP2077",
+    "CP77"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\CD Projekt Red\\Cyberpunk 2077"
+   ]
+  },
+  "thewitcher3": {
+   "name": "The Witcher 3: Wild Hunt",
+   "appid": "292030",
+   "aliases": [
+    "The Witcher 3",
+    "Witcher 3",
+    "TW3"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\CD Projekt Red\\witcher3"
+   ]
+  },
+  "baldursgate3": {
+   "name": "Baldur's Gate 3",
+   "appid": "1086940",
+   "aliases": [
+    "Baldurs Gate 3",
+    "Baldur's Gate 3",
+    "BG3"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Larian Studios\\Baldur's Gate 3",
+    "{LOCAL}\\Larian Studios\\Baldurs Gate 3"
+   ]
+  },
+  "divinityoriginalsin2": {
+   "name": "Divinity: Original Sin 2",
+   "appid": "435150",
+   "aliases": [
+    "Divinity Original Sin 2",
+    "DOS2"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Larian Studios\\Divinity Original Sin 2"
+   ]
+  },
+  "skyrim": {
+   "name": "The Elder Scrolls V: Skyrim",
+   "appid": "72850",
+   "aliases": [
+    "Skyrim",
+    "Skyrim Special Edition",
+    "Skyrim SE",
+    "TESV"
+   ],
+   "patterns": [
+    "{LOCAL}\\Skyrim Special Edition",
+    "{DOCS}\\My Games\\Skyrim Special Edition",
+    "{DOCS}\\My Games\\Skyrim"
+   ]
+  },
+  "fallout4": {
+   "name": "Fallout 4",
+   "appid": "377160",
+   "aliases": [
+    "Fallout 4",
+    "FO4"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Fallout4",
+    "{DOCS}\\My Games\\Fallout4"
+   ]
+  },
+  "fallout76": {
+   "name": "Fallout 76",
+   "appid": "1151340",
+   "aliases": [
+    "Fallout 76",
+    "FO76"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Fallout76",
+    "{DOCS}\\My Games\\Fallout 76",
+    "{DOCS}\\My Games\\Fallout76"
+   ]
+  },
+  "starfield": {
+   "name": "Starfield",
+   "appid": "1716740",
+   "aliases": [
+    "Starfield"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Starfield",
+    "{DOCS}\\My Games\\Starfield"
+   ]
+  },
+  "doometernal": {
+   "name": "DOOM Eternal",
+   "appid": "782330",
+   "aliases": [
+    "DOOM Eternal",
+    "Doom Eternal"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\id Software\\DOOMEternal"
+   ]
+  },
+  "gtav": {
+   "name": "Grand Theft Auto V",
+   "appid": "271590",
+   "aliases": [
+    "GTA 5",
+    "GTA V",
+    "GTA5",
+    "Grand Theft Auto V"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Rockstar Games\\GTA V",
+    "{DOCS}\\Rockstar Games\\GTA V"
+   ]
+  },
+  "rdr2": {
+   "name": "Red Dead Redemption 2",
+   "appid": "1174180",
+   "aliases": [
+    "Red Dead Redemption 2",
+    "RDR2"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Rockstar Games\\Red Dead Redemption 2",
+    "{DOCS}\\Rockstar Games\\RDR2"
+   ]
+  },
+  "stardewvalley": {
+   "name": "Stardew Valley",
+   "appid": "413150",
+   "aliases": [
+    "Stardew Valley",
+    "Stardew"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\StardewValley"
+   ]
+  },
+  "terraria": {
+   "name": "Terraria",
+   "appid": "105600",
+   "aliases": [
+    "Terraria"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Terraria",
+    "{DOCS}\\My Games\\Terraria"
+   ]
+  },
+  "hollowknight": {
+   "name": "Hollow Knight",
+   "appid": "367520",
+   "aliases": [
+    "Hollow Knight",
+    "HK"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCALLOW}\\Team Cherry\\Hollow Knight"
+   ]
+  },
+  "celeste": {
+   "name": "Celeste",
+   "appid": "504230",
+   "aliases": [
+    "Celeste"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Celeste"
+   ]
+  },
+  "factorio": {
+   "name": "Factorio",
+   "appid": "427520",
+   "aliases": [
+    "Factorio"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\Factorio"
+   ]
+  },
+  "minecraft": {
+   "name": "Minecraft",
+   "aliases": [
+    "Minecraft",
+    "Minecraft Java Edition"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\.minecraft"
+   ]
+  },
+  "deeprockgalactic": {
+   "name": "Deep Rock Galactic",
+   "appid": "548430",
+   "aliases": [
+    "Deep Rock Galactic",
+    "DRG"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Deep Rock Galactic"
+   ]
+  },
+  "valheim": {
+   "name": "Valheim",
+   "appid": "892970",
+   "aliases": [
+    "Valheim"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCALLOW}\\IronGate\\Valheim"
+   ]
+  },
+  "lethalcompany": {
+   "name": "Lethal Company",
+   "appid": "1966720",
+   "aliases": [
+    "Lethal Company"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCALLOW}\\ZeekerssRBLX\\Lethal Company"
+   ]
+  },
+  "palworld": {
+   "name": "Palworld",
+   "appid": "1623730",
+   "aliases": [
+    "Palworld"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Pal\\Saved"
+   ]
+  },
+  "helldivers2": {
+   "name": "HELLDIVERS 2",
+   "appid": "553850",
+   "aliases": [
+    "Helldivers 2",
+    "HELLDIVERS 2",
+    "HD2"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\Arrowhead\\Helldivers2"
+   ]
+  },
+  "nomanssky": {
+   "name": "No Man's Sky",
+   "appid": "275850",
+   "aliases": [
+    "No Man's Sky",
+    "No Mans Sky",
+    "NMS"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\HelloGames\\NMS"
+   ]
+  },
+  "satisfactory": {
+   "name": "Satisfactory",
+   "appid": "526870",
+   "aliases": [
+    "Satisfactory"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\FactoryGame\\Saved"
+   ]
+  },
+  "subnautica": {
+   "name": "Subnautica",
+   "appid": "264710",
+   "aliases": [
+    "Subnautica"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Subnautica",
+    "{APPDATA}\\Unknown Worlds\\Subnautica"
+   ]
+  },
+  "monsterhunterworld": {
+   "name": "Monster Hunter: World",
+   "appid": "582010",
+   "aliases": [
+    "Monster Hunter World",
+    "MHW"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\CAPCOM\\MonsterHunterWorld"
+   ]
+  },
+  "monsterhunterrise": {
+   "name": "Monster Hunter Rise",
+   "appid": "1446780",
+   "aliases": [
+    "Monster Hunter Rise",
+    "MHRise",
+    "MHR"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\CAPCOM\\MonsterHunterRise"
+   ]
+  },
+  "monsterhunterwilds": {
+   "name": "Monster Hunter Wilds",
+   "appid": "2246340",
+   "aliases": [
+    "Monster Hunter Wilds",
+    "MHWilds",
+    "MHWi"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\CAPCOM\\MonsterHunterWilds"
+   ]
+  },
+  "apexlegends": {
+   "name": "Apex Legends",
+   "appid": "1172470",
+   "aliases": [
+    "Apex Legends",
+    "Apex"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Respawn\\Apex"
+   ]
+  },
+  "thecrewmotorfest": {
+   "name": "The Crew Motorfest",
+   "aliases": [
+    "The Crew Motorfest"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Ubisoft Game Launcher\\savegame_storage"
+   ]
+  },
+  "control": {
+   "name": "Control",
+   "appid": "870780",
+   "aliases": [
+    "Control"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Remedy\\Control"
+   ]
+  },
+  "alanwake2": {
+   "name": "Alan Wake 2",
+   "appid": "1088850",
+   "aliases": [
+    "Alan Wake 2",
+    "AW2"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Remedy\\AlanWake2"
+   ]
+  },
+  "minecraftdungeons": {
+   "name": "Minecraft Dungeons",
+   "appid": "1672970",
+   "aliases": [
+    "Minecraft Dungeons"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Mojang\\Minecraft Dungeons"
+   ]
+  },
+  "godofwar": {
+   "name": "God of War",
+   "appid": "1593500",
+   "aliases": [
+    "God of War",
+    "God of War 2018"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\GodOfWar"
+   ]
+  },
+  "godofwarragnarok": {
+   "name": "God of War Ragnarök",
+   "appid": "2322010",
+   "aliases": [
+    "God of War Ragnarok",
+    "God of War Ragnarok 2022"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\GodOfWarRagnarok"
+   ]
+  },
+  "horizonzerodawn": {
+   "name": "Horizon Zero Dawn",
+   "appid": "1151640",
+   "aliases": [
+    "Horizon Zero Dawn",
+    "HZD"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\HorizonZeroDawn"
+   ]
+  },
+  "thehuntshowdown": {
+   "name": "Hunt: Showdown 1896",
+   "appid": "594650",
+   "aliases": [
+    "Hunt Showdown",
+    "Hunt: Showdown",
+    "Hunt"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{USERPROFILE}\\Saved Games\\Hunt Showdown 1896"
+   ]
+  },
+  "forzahorizon5": {
+   "name": "Forza Horizon 5",
+   "appid": "1551360",
+   "aliases": [
+    "Forza Horizon 5",
+    "FH5"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Packages\\Microsoft.624F8B84B80*"
+   ]
+  },
+  "seaofthieves": {
+   "name": "Sea of Thieves",
+   "appid": "1172620",
+   "aliases": [
+    "Sea of Thieves",
+    "SoT"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Packages\\Microsoft.SeaofThieves*"
+   ]
+  },
+  "deathstranding": {
+   "name": "Death Stranding",
+   "appid": "1190460",
+   "aliases": [
+    "Death Stranding",
+    "Death Stranding DC"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\KojimaProductions"
+   ]
+  },
+  "liesofp": {
+   "name": "Lies of P",
+   "appid": "1627720",
+   "aliases": [
+    "Lies of P"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Lies of P"
+   ]
+  },
+  "returnal": {
+   "name": "Returnal",
+   "appid": "1649080",
+   "aliases": [
+    "Returnal"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Returnal"
+   ]
+  },
+  "dragonsdogma2": {
+   "name": "Dragon's Dogma 2",
+   "appid": "2054970",
+   "aliases": [
+    "Dragons Dogma 2",
+    "Dragon's Dogma 2",
+    "DD2"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{APPDATA}\\Dragons Dogma 2"
+   ]
+  },
+  "warframe": {
+   "name": "Warframe",
+   "appid": "230410",
+   "aliases": [
+    "Warframe"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Warframe"
+   ]
+  },
+  "pathofexile": {
+   "name": "Path of Exile",
+   "appid": "238960",
+   "aliases": [
+    "Path of Exile",
+    "POE"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\GrindingGearGames\\Path of Exile"
+   ]
+  },
+  "pathofexile2": {
+   "name": "Path of Exile 2",
+   "appid": "2694490",
+   "aliases": [
+    "Path of Exile 2",
+    "POE2"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\GrindingGearGames\\Path of Exile 2"
+   ]
+  },
+  "catobutteredcat": {
+   "name": "CATO: Buttered Cat",
+   "appid": "1999520",
+   "aliases": [
+    "CATO",
+    "CATO: Buttered Cat"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Team Woll\\CATO"
+   ]
+  },
+  "fearstofathomscratchcreek": {
+   "name": "Fears to Fathom - Scratch Creek",
+   "appid": "4121170",
+   "aliases": [
+    "Fears to Fathom - Scratch Creek"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Rayll Studios\\Fears to Fathom - Scratch Creek"
+   ]
+  },
+  "plagueincevolved": {
+   "name": "Plague Inc: Evolved",
+   "appid": "246620",
+   "aliases": [
+    "Plague Inc Evolved",
+    "Plague Inc. Evolved"
+   ],
+   "patterns": [
+    "{LOCAL}\\Ndemic Creations\\Plague Inc. Evolved"
+   ]
+  },
+  "deathstranding2": {
+   "name": "DEATH STRANDING 2: ON THE BEACH",
+   "appid": "3280350",
+   "aliases": [
+    "DEATH STRANDING 2 ON THE BEACH"
+   ],
+   "patterns": [
+    "{LOCAL}\\DEATH STRANDING 2 - ON THE BEACH"
+   ]
+  },
+  "towntocity": {
+   "name": "Town To City",
+   "appid": "3115220",
+   "aliases": [
+    "Town To City",
+    "TownToCity"
+   ],
+   "patterns": [
+    "{LOCAL}\\TownToCity"
+   ]
+  },
+  "wildwestdynasty": {
+   "name": "Wild West Dynasty",
+   "appid": "1329880",
+   "aliases": [
+    "Wild West Dynasty",
+    "wwd"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\MPS\\wwd"
+   ]
+  },
+  "goingmedieval": {
+   "name": "Going Medieval",
+   "appid": "1029780",
+   "aliases": [
+    "Going Medieval",
+    "Foxy Voxel_Going Medieval"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Unity\\Foxy Voxel_Going Medieval"
+   ]
+  },
+  "pcbuildingsimulator2": {
+   "name": "PC Building Simulator 2",
+   "aliases": [
+    "PC Building Simulator 2",
+    "PCBS2"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Epic Games Publishing\\PCBS2",
+    "{LOCAL}\\PCBS2\\Saved\\SaveGames"
+   ]
+  },
+  "mecchachameleon": {
+   "name": "MECCHA CHAMELEON",
+   "appid": "4704690",
+   "aliases": [
+    "MECCHA CHAMELEON",
+    "Meccha Chameleon",
+    "Chameleon"
+   ],
+   "patterns": [
+    "{LOCAL}\\Chameleon"
+   ]
+  },
+  "eurotrucksimulator2": {
+   "name": "Euro Truck Simulator 2",
+   "appid": "227300",
+   "aliases": [
+    "Euro Truck Simulator 2",
+    "euro_truck_simulator_2",
+    "ETS2"
+   ],
+   "patterns": []
+  },
+  "indianajonesandthegreatcircle": {
+   "name": "Indiana Jones and the Great Circle",
+   "appid": "2677660",
+   "aliases": [
+    "Indiana Jones and the Great Circle",
+    "TheGreatCircle",
+    "The Great Circle"
+   ],
+   "patterns": [
+    "{SAVEDGAMES}\\MachineGames\\TheGreatCircle"
+   ]
+  },
+  "burglignomes": {
+   "name": "Burglin' Gnomes",
+   "appid": "3844970",
+   "aliases": [
+    "Burglin Gnomes",
+    "Gnomium"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\*\\Gnomium"
+   ]
+  },
+  "bladeandsorcery": {
+   "name": "Blade & Sorcery",
+   "appid": "629730",
+   "aliases": [
+    "Blade and Sorcery",
+    "Blade & Sorcery",
+    "BladeAndSorcery"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Warpfrog\\BladeAndSorcery"
+   ]
+  },
+  "castnchill": {
+   "name": "Cast n Chill",
+   "appid": "3483740",
+   "aliases": [
+    "Cast n Chill",
+    "CastNChill"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Wombat Brawler\\Cast n Chill"
+   ]
+  },
+  "spaceflightsimulator": {
+   "name": "Spaceflight Simulator",
+   "appid": "1718870",
+   "aliases": [
+    "Spaceflight Simulator",
+    "SpaceflightSimulator"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Stef Morojna\\Spaceflight Simulator"
+   ]
+  },
+  "botanymanor": {
+   "name": "Botany Manor",
+   "appid": "1425350",
+   "aliases": [
+    "Botany Manor"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Balloon Studios\\Botany Manor"
+   ]
+  },
+  "dontsleepwiththefishes": {
+   "name": "Don't Sleep With The Fishes",
+   "appid": "4834070",
+   "aliases": [
+    "Dont Sleep With The Fishes",
+    "DontSleepWithTheFishes"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\DopplerGhost\\DontSleepWithTheFishes"
+   ]
+  },
+  "inazumaelevenvictoryroad": {
+   "name": "INAZUMA ELEVEN: Victory Road",
+   "appid": "2799860",
+   "aliases": [
+    "INAZUMA ELEVEN Victory Road",
+    "INAZUMA ELEVEN Victory Road"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\LEVEL5 Inc_\\INAZUMA ELEVEN Victory Road"
+   ]
+  },
+  "thepedestrian": {
+   "name": "The Pedestrian",
+   "appid": "466630",
+   "aliases": [
+    "The Pedestrian"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\Skookum Arts\\The Pedestrian"
+   ]
+  },
+  "theplanetcrafter": {
+   "name": "The Planet Crafter",
+   "appid": "1284190",
+   "aliases": [
+    "Planet Crafter",
+    "The Planet Crafter"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\MijuGames\\Planet Crafter"
+   ]
+  },
+  "yeahyouwantthosegames": {
+   "name": "YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM!",
+   "appid": "2348100",
+   "aliases": [
+    "THOSE GAMES",
+    "Yeah You Want Those Games"
+   ],
+   "patterns": [
+    "{LOCALLOW}\\D3PUBLISHER Inc_\\THOSE GAMES"
+   ]
+  },
+  "remnant2": {
+   "name": "Remnant 2",
+   "appid": "1282100",
+   "aliases": [
+    "Remnant 2",
+    "Remnant II"
+   ],
+   "save_and_config": true,
+   "patterns": [
+    "{LOCAL}\\Remnant2"
+   ]
+  }
+ },
+ "non_game_folder_names": [
+  "achievements",
+  "adobe",
+  "amd",
+  "apple",
+  "arena",
+  "asp.net",
+  "atlauncher",
+  "audacity",
+  "battle.net",
+  "battlenet",
+  "betterdiscord",
+  "blender foundation",
+  "blizzard",
+  "blob_storage",
+  "brave",
+  "cache",
+  "cache storage",
+  "code",
+  "code cache",
+  "compatdata",
+  "compatibility",
+  "crashhandler",
+  "crashpad",
+  "crashreportclient",
+  "crashreports",
+  "cryptneturlcache",
+  "curseforge",
+  "d3dscache",
+  "directx",
+  "discord",
+  "docker",
+  "dotnet",
+  "dotnetruntime",
+  "dropbox",
+  "dxcache",
+  "eac",
+  "easyanticheat",
+  "electron",
+  "epic online services",
+  "epicgameslauncher",
+  "equicord",
+  "everything",
+  "fraps",
+  "geforce experience",
+  "githubdesktop",
+  "gog.com",
+  "google",
+  "gpu cache",
+  "gpucache",
+  "hwinfo",
+  "icue",
+  "indexeddb",
+  "intel",
+  "internet explorer",
+  "java",
+  "jetbrains",
+  "local storage",
+  "logitech",
+  "lua",
+  "microsoft",
+  "modules",
+  "mozilla",
+  "mumble",
+  "nodejs",
+  "notepad++",
+  "npm",
+  "nvidia",
+  "nvidia corporation",
+  "obs",
+  "obs-studio",
+  "obsstudio",
+  "openasar",
+  "opera software",
+  "origin",
+  "overwolf",
+  "packages",
+  "pending",
+  "powershell",
+  "poweryoys",
+  "python",
+  "qtproject",
+  "razer",
+  "realtek",
+  "redist",
+  "rockstar games launcher",
+  "ryzen",
+  "service worker",
+  "session storage",
+  "shadercache",
+  "shared storage",
+  "sharex",
+  "spotify",
+  "steelseries",
+  "streamlabs",
+  "teamspeak",
+  "telegram desktop",
+  "telegramdesktop",
+  "temp",
+  "tmp",
+  "twitch",
+  "ubisoft",
+  "unity",
+  "unitycrashhandler32",
+  "unitycrashhandler64",
+  "unknown unity application",
+  "unreal engine",
+  "valve",
+  "vencord",
+  "vlc",
+  "vscode",
+  "vulkan",
+  "webrtc event logs",
+  "windows",
+  "windowsapps",
+  "windowspowershell",
+  "xbox",
+  "xboxgamebar",
+  "xboxlive",
+  "zoom"
+ ],
+ "delisted_aliases": {
+  "f1 2021": "1134570",
+  "f12021": "1134570",
+  "rocket league": "252950",
+  "rocketleague": "252950",
+  "fall guys": "1097150",
+  "fallguys": "1097150",
+  "fall guys ultimate knockout": "1097150",
+  "death stranding 2": "3280350",
+  "death stranding 2 on the beach": "3280350",
+  "deathstranding2": "3280350",
+  "dont sleep with the fishes": "4834070",
+  "dontsleepwiththefishes": "4834070",
+  "diablo 2 resurrected": "diablo-ii-resurrected",
+  "diablo ii resurrected": "diablo-ii-resurrected"
+ },
+ "delisted_metadata": {
+  "1134570": {
+   "name": "F1 2021"
+  },
+  "252950": {
+   "name": "Rocket League"
+  },
+  "1097150": {
+   "name": "Fall Guys"
+  },
+  "3280350": {
+   "name": "DEATH STRANDING 2: ON THE BEACH"
+  },
+  "4834070": {
+   "name": "Don't Sleep With The Fishes"
+  }
+ },
+ "theme_options": [
+  {
+   "id": "mono",
+   "label": "Mono",
+   "description": "Minimal black and white with classic serif type."
+  },
+  {
+   "id": "neon",
+   "label": "Neon",
+   "description": "Classic cyan and purple look."
+  },
+  {
+   "id": "rubellite",
+   "label": "Rubellite",
+   "description": "Deep rubellite red."
+  },
+  {
+   "id": "midnight",
+   "label": "Midnight",
+   "description": "Cool blue and steel accents."
+  },
+  {
+   "id": "ember",
+   "label": "Ember",
+   "description": "Warm orange and crimson accents."
+  },
+  {
+   "id": "emerald",
+   "label": "Emerald",
+   "description": "Green highlights with a darker base."
+  },
+  {
+   "id": "custom",
+   "label": "Custom",
+   "description": "Pick your own accent color with the color picker or a hex code."
+  }
+ ],
+ "font_options": [
+  {
+   "id": "inter",
+   "label": "Inter",
+   "description": "Modern UI default with clean spacing."
+  },
+  {
+   "id": "system",
+   "label": "System UI",
+   "description": "Uses the native Windows/system interface font."
+  },
+  {
+   "id": "dm-mono",
+   "label": "DM Mono",
+   "description": "A crisp developer-style monospace font stack."
+  },
+  {
+   "id": "trebuchet",
+   "label": "Trebuchet MS",
+   "description": "Rounded and friendly without needing bundled font files."
+  },
+  {
+   "id": "georgia",
+   "label": "Georgia",
+   "description": "Elegant serif option with strong readability."
+  },
+  {
+   "id": "mono",
+   "label": "JetBrains-style Mono",
+   "description": "A technical monospace look using local system monospace fonts."
+  },
+  {
+   "id": "roboto-slab",
+   "label": "Roboto Slab",
+   "description": "A sharper slab-serif look for the whole app."
+  },
+  {
+   "id": "roboto-condensed",
+   "label": "Roboto Condensed",
+   "description": "Narrower, compact interface style."
+  },
+  {
+   "id": "fraktur",
+   "label": "Franktur",
+   "description": "Decorative gothic display style."
+  },
+  {
+   "id": "atkinson-hyperlegible",
+   "label": "Atkinson Hyperlegible",
+   "description": "Built for readability with clearer character shapes."
+  }
+ ]
+}

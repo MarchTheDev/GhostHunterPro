@@ -45,9 +45,14 @@ class StateStore:
         if not isinstance(self.data.get("excluded_games"), dict):
             self.data["excluded_games"] = {}
         if not isinstance(self.data.get("theme"), str):
-            self.data["theme"] = "neon"
+            self.data["theme"] = "mono"
         if not isinstance(self.data.get("font"), str):
-            self.data["font"] = "inter"
+            self.data["font"] = "georgia"
+        # One-time switch to the new minimal look for existing installs.
+        if not self.data.get("mono_ui_applied"):
+            self.data["theme"] = "mono"
+            self.data["font"] = "georgia"
+            self.data["mono_ui_applied"] = True
         if not isinstance(self.data.get("custom_theme_color"), str):
             self.data["custom_theme_color"] = "#d946ef"
         if not isinstance(self.data.get("custom_theme_presets"), list):
@@ -105,10 +110,10 @@ class StateStore:
         self.save()
 
     def theme(self) -> str:
-        return str(self.data.get("theme", "neon"))
+        return str(self.data.get("theme", "mono"))
 
     def set_theme(self, theme_name: str) -> None:
-        self.data["theme"] = str(theme_name or "neon")
+        self.data["theme"] = str(theme_name or "mono")
         self.save()
 
     def theme_mode(self) -> str:
@@ -121,7 +126,7 @@ class StateStore:
         self.save()
 
     def font(self) -> str:
-        return str(self.data.get("font", "inter"))
+        return str(self.data.get("font", "georgia"))
 
     def set_font(self, font_name: str) -> None:
         self.data["font"] = str(font_name or "inter")
